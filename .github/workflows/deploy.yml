@@ -19,7 +19,7 @@ jobs:
   build:
     runs-on: ubuntu-22.04
     steps:
-      - uses: actions/checkout@v6 #= git clone
+      - uses: actions/checkout@v7 #= git clone
         with:
           fetch-depth: 0 # Fetch all history for git info
           submodules: recursive
